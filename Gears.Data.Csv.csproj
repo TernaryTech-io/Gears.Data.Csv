@@ -26,7 +26,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\Core\Gears.Data.Core.csproj" />
+    <ProjectReference Include="..\..\Gears.Framework\Gears.Framework.csproj" />
   </ItemGroup>
   <ItemGroup>
     <None Update="gears.png;LICENSE;README.md" Pack="true" PackagePath="\" />
