@@ -4,6 +4,8 @@
     <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
+    <Description>CSV file provider for Gears.Framework: read, query and write CSV files through the same API as a database.</Description>
+    <PackageTags>gears;data;csv;file</PackageTags>
     <Company>Ternary Technology, LLC</Company>
     <ApplicationIcon>gears.ico</ApplicationIcon>
     <PackageIcon>gears.png</PackageIcon>
